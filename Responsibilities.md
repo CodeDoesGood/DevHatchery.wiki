@@ -5,7 +5,7 @@ If you are a Lead Mentor it is your responsibility to be aware of the responsibi
 Note: Sometimes we may have projects which are advanced or have tight deadlines which will be staffed by only mentors / experienced developers. In these cases responsibilities will not include mentoring.
 
 [Lead Mentor Responsibilities](#lead-mentor-responsibilities)  
-[Assistant Mentor Responsibilities](#assistant-mentor-responsibilities) 
+[Assistant Mentor Responsibilities](#assistant-mentor-responsibilities)  
 [Developer Responsibilities](#developer-responsibilities)   
 [Hatchling Responsibilities](#hatchling-responsibilities)  
 
