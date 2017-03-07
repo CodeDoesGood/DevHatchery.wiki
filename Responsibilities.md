@@ -2,8 +2,11 @@ Please review the list of responsibilities below. It is up to you to ensure you 
 
 If you are a Lead Mentor it is your responsibility to be aware of the responsibilities of your Assistant Mentor (if you have one) and of the Hatchlings on your team. 
 
+Note: Sometimes we may have projects which are advanced or have tight deadlines which will be staffed by only mentors / experienced developers. In these cases responsibilities will not include mentoring.
+
 [Lead Mentor Responsibilities](#lead-mentor-responsibilities)  
-[Assistant Mentor Responsibilities](#assistant-mentor-responsibilities)  
+[Assistant Mentor Responsibilities](#assistant-mentor-responsibilities) 
+[Developer Responsibilities](#developer-responsibilities)   
 [Hatchling Responsibilities](#hatchling-responsibilities)  
 
 
@@ -33,11 +36,15 @@ If you are a Lead Mentor it is your responsibility to be aware of the responsibi
 ###Required
 - Your main responsibility is to provide mentorship. A lot of mentors will be in this role for the first time as often experienced mentors will be given lead mentor roles. We understand you are learning. Your lead mentor is there to help you learn how to talk to new learners, how to give feedback, what to look for and it’s up to you to be open to learning and not take any of this teaching personally. We are all allies here, our primary goals are to learn, to teach, to support, and more importantly to do all of this with an open heart and a confident mind. If you are feeling you are being attacked, or you feel you are bad at being a mentor or developer after receiving feedback hop into our support channel, message a peer supporter, or contact a staff member. These feelings are natural and part of our job as lead mentors and staff is to help you get through these feelings.
 - Regularly inspect work done by hatchlings looking for conformance to our process, policies, and style guides as well as look for mistakes and provide feedback on other solutions they could have used. If you feel a solution implemented by a hatchling will cause technical debt it is up to you to explain what your concerns are about their solution, teach them a better solution, and create a ticket for them to make the changes.
-- Help the lead, when asked. If you are not able to commit the time to do something a lead has asked you to do it is your responsibility to tell them this so they are aware of what is happening on their project (as that is their main responsibility) and then one of you will have to find another mentor to assist. If the project requires an additional assistant mentor be added permanently please leave the coordination of that to the lead mento
+- Help the lead, when asked. If you are not able to commit the time to do something a lead has asked you to do it is your responsibility to tell them this so they are aware of what is happening on their project (as that is their main responsibility) and then one of you will have to find another mentor to assist. If the project requires an additional assistant mentor be added permanently please leave the coordination of that to the Lead Mentor
 
 ###Optional
-- Optionally lead mentors may take tickets and do development
+- Optionally assistant mentors may take tickets and do development
 - Answer questions in the dev hatchery channel. We do require that you are a member of this channel even if you are not actively answering questions (though we encourage assistant mentors to answer questions as this is part of your training to be a lead). You are required to leave your @channel notifications on for it. Only staff have permission to use the @channel keyword and will only use it when there is something we’d like everyone to see. Note: Any required reading will be sent to you directly via email. @channel announcements will be nice-to-know information, not need-to-know. 
+
+
+##Developer Responsibilities
+Sometimes an experienced developer will join us who prefers not to take on a mentoring role. In these situations the developer has the same responsibilities as a Hatchling minus peer support. Developers will not be mentored by Lead or Assistant Mentors however their code is still subject to code review and they will still receive code review feedback but it will be based on the integrity of the project and not mentorship. Attitude is incredibly important -- even if you are not mentoring the Hatchlings on your team will be looking up to you. Please act accordingly.
 
      
 ##Hatchling Responsibilities
