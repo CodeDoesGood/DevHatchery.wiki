@@ -37,7 +37,7 @@ We request you first attempt to find assistance by posting in the @general-leade
 
 ###Optional
 - Optionally Lead Mentors may take tickets and do development
-- Answer questions in your platform channel (@dev-android, @dev-ios, & @dev-web) when you have time and be present in the @general-devhatchery. 
+- Answer questions in your platform channel (@dev-android, @dev-ios, & @dev-web) when you have time and be present in the @general-devhatchery and @general-leadership which is a private channel where it is safe to discuss sensitive topics. 
 
      
 ##Assistant Mentor Responsibilities
@@ -50,7 +50,7 @@ We request you first attempt to find assistance by posting in the @general-leade
 
 ###Optional
 - Optionally Assistant Mentors may take tickets and do development
-- Answer questions in your platform channel (@dev-android, @dev-ios, & @dev-web) when you have time and be present in the @general-devhatchery. We do require that you are a member of this channel even if you are not actively responding to posts. You are required to leave your @channel notifications on for it. Only staff have permission to use the @channel keyword and will only use it when there is something we’d like everyone to see. Note: Any required reading will be sent to you directly via email. @channel announcements will be nice-to-know information, not need-to-know.
+- Answer questions in your platform channel (@dev-android, @dev-ios, & @dev-web) when you have time and be present in the @general-devhatchery. 
 
 
 ##Developer Responsibilities
