@@ -1,0 +1,33 @@
+#Distributed Authority#
+
+##Has this happened to you?##
+_You’ve been working or volunteering for an organization for awhile and have an idea that might improve outcomes related to your organization’s interests.  Two scenarios may play out…  
+
+1. _You approach a “senior” member of the group and propose your idea. “Well, it’s never been done that way before.  I don’t see why we need to change.”_  
+
+2. _You realize that you’ll hear “no” and figure it’s better to ask for forgiveness rather than permission so you proceed with your idea._  
+
+Or this…
+
+_You’re a programmer, but also have a knack for photography and multimedia creation.  You ask about helping out with the multimedia department at work a couple hours per week.  “That’s not in your job description…”_
+
+A common problem with many organizations is that the structure rarely changes.  Start-ups move too fast and are concerned with the product rather than structure.  Multinationals are so large, they can’t update their organizational structure quickly enough.  Non-profits may have a budget so small that time and money are spent on the cause, not updating the rules and regulations.
+
+Distributed authority (DA) is a response to the aforementioned issues.  Instead of a organization based solely on hierarchy and limited responsibilities, DA allows for a dynamic change in the org structure as needed and implemented by circles rather than one key authority.  
+
+##How does it work?##
+First and foremost, DA is not the elimination of an organizational hierarchy.  Companies, non-profits, schools all still have a vertical structure with leaders.  The difference with DA is that the expert often changes based on the change in the role.  In DA, the role is the focus rather than the employee.  The role is updated on a local level to fit the needs of the group rather than waiting on a senior manager to spend a couple days watching a team work together and then decide to update each individual’s responsibilities.  Instead, the group self-governs, delegates responsibilities and establishes a local chain of command. 
+
+This delegation of responsibility can be customized to the team’s needs (whether it’s one remote worker or a team of workers).  Responsibility is not necessarily based on years with the company or organization but with the experience and talents associated with each contributor.  
+
+##For example:##
+_A group of five developers suddenly has a member leave.  She was responsible for much of the back-end development of their project.  The group convenes and rather than wait for some upper management in another part of the country to decide how to replace the position, the team decides that Sabine and Jeremy could share the responsibility of the tasks as they have both an interest in learning back-end development and can free up some of their time to focus on learning.  Similarly, another team in the organization may face the same issue, but decided to tackle the problem a different way--perhaps all five choose to handle responsibility._  In short, each team self governs.
+
+##Now, about those rules…##
+It is simply delusional to think an organization could have a flat structure.  By that, everyone is equal and there are no “bosses”.  Each member has strengths and weaknesses and the beauty of DA is to allow each member to play to their strengths and build/improve their weaknesses.  As such, there is need for rules, hierarchy and delegation of responsibilities.  Typically, though, DA allows for a governance team, comprised of all types of individuals (i.e. not just upper-management) to establish clear rules that everyone, from the CEO to the temporary office worker, to follow.  _Who reports to whom? Who is allowed to start a new project? Who handles involvement with the media? How does a member switch projects?_  These are high-level questions which must have an authority to answer or direct. DA doesn’t replace the rules, it simply isolates the most important ones. This transparency allows for both a trusted, but not bloated hierarchy, but at the same time, a great deal of flexible decision making at the local or team level.
+
+##Hows is this integrated into CodeDoesGood?##
+There are persons responsible for deciding what projects will be taken on, the team members that will work on the project and the team lead(s) responsible for managing that project. Aside from that, the lead will decide how to best utilize the resources of the members (with their input) to complete the project. If there are issues, the team addresses them together and finds a solution. One team may travel a different path to complete a project than another team.  
+
+##In Summary##
+DA is a flexible delegation & semi-autonomous decision-making system that allows teams to locally implement project management solutions that best serve their talents.  CDG has adopted this system to allow for projects to be taken on that allow the talents & interests of its volunteers to be fully appreciated and utilized.
