@@ -4,7 +4,7 @@ Hatchlings may go through these levels one at a time or may skip levels. When a 
 Has completed only tutorial based projects or code samples. Has completed less than 20 of these.
 
 ### Hatchling 1: 
-Has either completed more than 20 tutorial based projects or code samples or has done a couple small projects on their own or on a team without following a tutorial. These are mostly or possibly only learning assignments and not full projects. Also full apps which only have a few views.
+Has either completed more than 20 tutorial based projects or code samples or has done a couple small projects on their own or on a team without following a tutorial. These are mostly or possibly only learning assignments and not full projects. Also full apps which only have a few screens.
 
 ### Hatchling 2: 
 Has completed at least one full app-store level project (does not have to be in an app-store) on their own or with a small team. 
