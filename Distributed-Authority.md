@@ -10,7 +10,7 @@ _You’ve been working or volunteering for an organization for awhile and have a
 
 Or this…
 
-_You’re a programmer, but also have a knack for photography and multimedia creation.  You ask about helping out with the multimedia department at work a couple hours per week.  “That’s not in your job description…”_
+_You’re a programmer, but also have a knack for photography and multimedia creation.  You ask about helping out with the multimedia department at work a couple hours per week.  The response: “That’s not in your job description…”_
 
 A common problem with many organizations is that the structure rarely changes.  Start-ups move too fast and are concerned with the product rather than structure.  Multinationals are so large, they can’t update their organizational structure quickly enough.  Non-profits may have a budget so small that time and money are spent on the cause, not updating the rules and regulations. CodeDoesGood is not immune to these issues, so we have decided to implement an organization practice known as Distributed Authority.
 
