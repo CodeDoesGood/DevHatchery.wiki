@@ -13,4 +13,13 @@ Some articles in the Dev Hatchery are required reading for any developer involve
 [Distributed Authority](2.-Distributed-Authority)  
 [Working Remotely](2.-Working-Remotely)
 
+Potential topics:  
+- confidence and imposter's syndrome  
+- interviewing  
+- learning styles    
+
 ### Chapter 3: Development Topics
+
+Potential topics:  
+- architecture styles  
+- testing  
