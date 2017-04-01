@@ -9,6 +9,12 @@ Note: Sometimes we may have projects which are advanced or have tight deadlines 
 [Developer Responsibilities](#developer-responsibilities)   
 [Hatchling Responsibilities](#hatchling-responsibilities)  
 
+## Most Important Rule of Them All
+In Progress Tickets must be updated WEEKLY. Even if the update is "no progress made this week". This is very very very important. The reason this is important is because if you do not update the ticket we do not know if you have worked on it, if you have forgotten it, if you are busy, or if you have gone MIA. We do not have time to track people down asking them to update their tickets.
+
+Volunteers who continually do not update their tickets may be removed from their project. Please ensure if you are going to be away for an extended period of time that you update your ticket with that information: "Will be away until ____". We will not remove you for missing a week, do not panic. But if you continue to skip weeks, and we have to talk to you about it many times, you will be removed from the project. The reason for this is because you are not adhering to one of our guiding principles: Strict procedures ensure efficient use of volunteer time.
+
+By not following our outlined procedures you cause more work for everyone else which means our volunteer time is not efficiently used. You can join another project again in the future when you have indicated to us that you have more time and will be able to adhere to our guiding principles.
 
 ## Lead Mentor Responsibilities
 
