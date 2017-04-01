@@ -1,6 +1,6 @@
 by: Ehsan Zaman - [iOS Developer](https://www.linkedin.com/in/ehsanzaman/), [Blogger](https://medium.com/@ehsanzaman)  
 
-Welcome! In this post, we’ll be discussing remote work. In the tech community, working remotely is very common as developers start out or transition - depending on where you are in your career - to contract roles where they prefer to work for themselves. Whether this may be you, or if you’re a full-time remote employee, or if you’re new to the tech world, this post will aim to shed light as to how you can improve your productivity and work-life balance. I will primarily discuss my experience as a remote junior developer and mention some tips I’ve received over the past few months.
+Welcome! In this post, we’ll be discussing remote work. In the tech community, working remotely is very common as developers start out or transition - depending on where you are in your career - to contract roles where they prefer to work for themselves. At CodeDoesGood we are all remote and often our team members will be in different time zones than us. Working from home and managing our workload without over working can be a hard thing to learn. Hopefully this post will aim to shed light as to how you can improve your productivity and work-life balance. I will primarily discuss my experience as a remote junior developer and mention some tips I’ve received over the past few months.
 
 **Preparation is Key - Set Up a Routine!**
 
