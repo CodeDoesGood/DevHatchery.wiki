@@ -25,4 +25,5 @@ Potential topics:
 - testing  
 
 ### Chapter X: Related Topics 
-- design (general only)
+[Design Principles](3.-Design-Principles)
+
